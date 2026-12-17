@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/293606024?v=4" width="110" alt="VistroLink Group logo" />
   <h1>VistroLink Group</h1>
   <h3>Software engineering. Digital products. Business transformation.</h3>
-  <p>🇵🇱 Poland · International software development</p>
+  <p>🇵🇱 Poland · 🇩🇿 Algeria · International software development</p>
   <a href="https://vistrolinkgroup.com/"><img src="https://img.shields.io/badge/Official_Website-Visit_VistroLink-164E9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website" /></a>
 </div>
 
@@ -10,7 +10,7 @@
 
 ## Who we are
 
-VistroLink Group is a Poland-based software development company focused on building modern digital products and custom business software. We bring together product thinking, software architecture and hands-on engineering to turn complex business requirements into reliable applications.
+VistroLink Group is a software development company operating across Poland and Algeria focused on building modern digital products and custom business software. We bring together product thinking, software architecture and hands-on engineering to turn complex business requirements into reliable applications.
 
 From initial concept to production deployment, our focus is on maintainable systems, thoughtful user experiences and long-term technical value.
 
@@ -39,23 +39,23 @@ From initial concept to production deployment, our focus is on maintainable syst
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 </p>
 
-## Meet our team
+## Meet our co-founders
 
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://sidalikharef.cc/"><img src="https://github.com/sidalikharef.png?size=200" width="128" alt="Sid-Ali Kharef" /></a>
+<a href="https://sidalikharef.cc/"><img src="https://github.com/sidalikharef.png?size=200" width="128" height="128" alt="Sid-Ali Kharef" /></a>
 <h3>Sid-Ali Kharef</h3>
-<strong>Co-Founder · Software Engineer</strong>
+<strong>Co-Founder · Senior Full-Stack Software Engineer</strong>
 <p>Full-stack engineering, backend architecture, SaaS, enterprise systems and production infrastructure.</p>
 <a href="https://sidalikharef.cc/">Portfolio</a> · <a href="https://github.com/sidalikharef">GitHub</a>
 </td>
 <td align="center" width="50%">
-<a href="https://khengaoui.com/projects/"><img src="https://api.dicebear.com/9.x/initials/png?seed=Aymen%20Khengaoui&amp;backgroundColor=164e9b" width="128" alt="Aymen Khengaoui initials" /></a>
+<a href="https://khengaoui.com/projects/"><img src="https://avatars.githubusercontent.com/u/97411427?v=4" width="128" height="128" alt="Aymen Khengaoui" /></a>
 <h3>Aymen Khengaoui</h3>
-<strong>VistroLink Group · Team</strong>
-<p>Explore Aymen’s professional portfolio and selected projects.</p>
-<a href="https://khengaoui.com/projects/">Portfolio &amp; Projects</a>
+<strong>Co-Founder · Senior Full-Stack Software Engineer</strong>
+<p>Full-stack engineering, DevOps, technical leadership and infrastructure — from user interfaces to production systems.</p>
+<a href="https://khengaoui.com/projects/">Portfolio &amp; Projects</a> · <a href="https://github.com/loordbeerus">GitHub</a>
 </td>
 </tr>
 </table>
@@ -74,5 +74,5 @@ Have a product idea, a business process to automate or an existing system to mod
 <div align="center">
   <a href="https://vistrolinkgroup.com/"><strong>vistrolinkgroup.com</strong></a>
   <p>Building software for a connected world.</p>
-  <sub>VistroLink Group · Poland</sub>
+  <sub>VistroLink Group · Poland &amp; Algeria</sub>
 </div>
